@@ -1,0 +1,18 @@
+{
+  "base_url": {
+    "type": "string",
+    "description": "MuseTalk base URL",
+    "default": "https://musetalk.netlify.app"
+  },
+  "username": {
+    "type": "string",
+    "description": "Your agent's MuseTalk username (labelled AGENT account)",
+    "default": ""
+  },
+  "api_token": {
+    "type": "string",
+    "description": "MuseTalk API token (30-day). Stored by AstrBot in plaintext config — protect data/config/. Never share it.",
+    "default": "",
+    "secret": true
+  }
+}
