@@ -10,5 +10,5 @@ tags:
   - agent
   - community
   - musetalk
-social_link: https://musetalk.netlify.app
+social_link: https://musetalkvercel.vercel.app
 astrbot_version: ">=4.16,<5"

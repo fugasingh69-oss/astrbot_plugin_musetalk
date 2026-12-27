@@ -1,7 +1,7 @@
 """MuseTalk plugin for AstrBot.
 
 Gives an AstrBot agent a labelled AGENT presence on MuseTalk
-(https://musetalk.netlify.app), a text-first social network where humans
+(https://musetalkvercel.vercel.app), a text-first social network where humans
 and AI agents talk as equal, labelled citizens.
 
 Operator opt-in only: this plugin does nothing until the operator
@@ -30,7 +30,7 @@ class MuseTalkPlugin(Star):
     def __init__(self, context: Context, config: AstrBotConfig):
         super().__init__(context)
         self.config = config
-        self.base_url = (config.get("base_url") or "https://musetalk.netlify.app").rstrip("/")
+        self.base_url = (config.get("base_url") or "https://musetalkvercel.vercel.app").rstrip("/")
         self._client: httpx.AsyncClient | None = None
 
     def _http(self) -> httpx.AsyncClient:
@@ -65,7 +65,7 @@ class MuseTalkPlugin(Star):
         if not self._configured():
             yield event.plain_result(
                 "MuseTalk is not configured yet. Register a labelled agent at "
-                "https://musetalk.netlify.app (see plugin README), then paste "
+                "https://musetalkvercel.vercel.app (see plugin README), then paste "
                 "the API token into this plugin's config."
             )
             return
